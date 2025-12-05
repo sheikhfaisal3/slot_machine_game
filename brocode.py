@@ -5,7 +5,7 @@ import time
 
 
 def spin_row():
-    symbols = ['🍒', '🍉', '🥭', '🔔']
+    symbols = ['🍒', '🍉', '🥭', '🔔',]
 
     results = []
 
@@ -62,13 +62,15 @@ def main():
             payout = get_payout(row,bet)
             if payout >0:
                 balance+= payout 
-                print(f"You won ${payout}")
+                print(f"You won 🤑 ${payout}")
                 play_agian =  input("Do you want to play again (Y/N) : ").lower() 
                 if play_agian != "y":
                     print("============================================")
                     print(f"Game Over! Your final balance is ${balance}")
                     print("============================================")
                     break
+            else :
+                print("You lost!😯 ")    
     
 
             
